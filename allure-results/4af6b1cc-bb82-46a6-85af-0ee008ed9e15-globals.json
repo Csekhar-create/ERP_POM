@@ -1,0 +1,1 @@
+{"attachments":[],"errors":[{"message":"beforeEach hook failed: TypeError: login.Launch_Url is not a function","trace":"TypeError: login.Launch_Url is not a function\n    at D:\\ERP_POM\\tests\\ERPSingleData.spec.ts:13:17","status":"broken","timestamp":1793618115053}]}

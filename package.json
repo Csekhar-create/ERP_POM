@@ -1,0 +1,26 @@
+{
+  "name": "erp_pom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Single-Data":"npx playwright test tests/ERPSingleData.spec.ts",
+    "test:allure":"npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+    "Html-reports":"npx playwright show-report",
+    "Mutiple-Json":"npx playwright test tests/MultipleDataJson.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.14.0",
+    "dotenv": "^18.0.9"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
