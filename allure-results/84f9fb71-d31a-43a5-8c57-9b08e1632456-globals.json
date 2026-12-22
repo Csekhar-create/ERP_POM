@@ -1,1 +1,0 @@
-{"attachments":[],"errors":[{"message":"beforeEach hook failed: Error: page.goto: url: expected string, got undefined","trace":"Error: page.goto: url: expected string, got undefined\n    at AdminLoginPage.Launch_url (D:\\ERP_POM\\pages\\AdminLoginPage.ts:24:25)\n    at D:\\ERP_POM\\tests\\ERPSingleData.spec.ts:13:17","status":"broken","timestamp":1793597481123}]}
